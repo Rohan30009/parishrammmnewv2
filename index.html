@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sukapha Studies · Parishram</title>
+  <meta http-equiv="refresh" content="0; url=app/index.html" />
+  <script>
+    // The new app is the main address. Old screens (#view=…) and old tools (#tool=…) still live in classic.html.
+    (function () {
+      var h = location.hash, s = location.search;
+      var old = /^#(view|tool)=/.test(h);
+      location.replace((old ? 'classic.html' : 'app/index.html') + s + h);
+    })();
+  </script>
+</head>
+<body>
+  <p>Opening Sukapha Studies. <a href="app/index.html">Continue</a>.</p>
+</body>
+</html>
